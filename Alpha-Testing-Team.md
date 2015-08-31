@@ -1,0 +1,55 @@
+### Members
+
+If you are interested in being part of the testing team, add your name - GitHub - Steam in here.
+
+| | GitHub | Steam |
+|--------|--------|--------|
+Noya      |  [/MNoya](https://github.com/MNoya/) |    [/id/mnoya](http://steamcommunity.com/id/mnoya) |
+
+
+***
+
+### Bug posting guidelines
+
+When reporting bugs in the issue tracker, it will help prevent confusion if we follow a standard format. Each bug should have the following sections if possible.
+
+**Summary:**
+
+Describe the bug that is happening in the game. Include any details that seem relevant like the frequency the bug happens, anything out of the ordinary that might have caused it, or if you were able to reproduce the result. 
+
+**Repro Steps:**
+
+Make a numbered list of the steps that caused this bug to occur.
+
+**Result:**
+
+Describe exactly what happens.
+
+**Expected Result:**
+
+Describe how the behavior should be different from the behavior you described. Be clear if you know the behavior is incorrect or if it just seems suspicious. 
+
+Primary sources for verifying behaviors should be http://classic.battle.net/war3/ and tests with wc3. To discuss and brainstorm, we'll be opening a discussion subforum on [ModDota](https://moddota.com/forums/) anytime soon.
+
+### Copy-ready format
+
+https://github.com/MNoya/DotaCraft/issues/new
+
+```
+**Summary:**
+
+Something need doing?
+
+**Repro Steps:**
+
+1. I can do that.
+2. Me not that kind of orc!
+
+**Result:**
+
+Whaaat?
+
+**Expected Result:**
+
+Work, work
+```
