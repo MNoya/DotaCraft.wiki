@@ -9,6 +9,7 @@ Arhowk    |  [/Arhowk](https://github.com/Arhowk/) | [/id/arhowk](http://steamco
 Dun1007 |  [/Dun1007](https://github.com/dun1007) | [/id/Dun1007](http://steamcommunity.com/profiles/76561198043890305) |
 SsnL      |  [/SsnL](https://github.com/SsnL/) |    [/id/SsnL](http://steamcommunity.com/id/SsnL) |
 leedarhed |  [/leedarhed](https://github.com/PetarTilevRusev/) |    [/id/leedarhed](http://steamcommunity.com/id/leedarhed) |
+wFX      |  [/vhpanisa](https://github.com/vhpanisa/) |    [/id/wFX](http://steamcommunity.com/id/wFX_) |
 
 ***
 
