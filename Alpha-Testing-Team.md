@@ -6,7 +6,7 @@ If you are interested in being part of the testing team, add your name - GitHub 
 |--------|--------|--------|
 Noya      |  [/MNoya](https://github.com/MNoya/) |    [/id/mnoya](http://steamcommunity.com/id/mnoya) |
 Arhowk    |  [/Arhowk](https://github.com/Arhowk/) | [/id/arhowk](http://steamcommunity.com/profiles/76561198028163607) |
-Dun1007 |  [/Arhowk](https://github.com/dun1007) | [/id/Dun1007](http://steamcommunity.com/profiles/76561198043890305) |
+Dun1007 |  [/Dun1007](https://github.com/dun1007) | [/id/Dun1007](http://steamcommunity.com/profiles/76561198043890305) |
 
 ***
 
