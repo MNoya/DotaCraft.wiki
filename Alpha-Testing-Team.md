@@ -1,6 +1,6 @@
 ### Members
 
-If you are interested in being part of the testing team, add your name - GitHub - Steam in here.
+If you are interested in being part of the testing team, add your name in here.
 
 Make use of the [Test Commands](https://github.com/MNoya/DotaCraft/wiki/Test-Commands) to ease your debugging.
 
