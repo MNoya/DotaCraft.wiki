@@ -13,6 +13,7 @@ wFX      |  [/vhpanisa](https://github.com/vhpanisa/) |    [/id/wFX](http://stea
 TheBrunox |  [/Thebrunox](https://github.com/thebrunox/) |    [/id/Thebrunox](http://steamcommunity.com/profiles/76561198126592317) |
 gaius |  [/HarrySpanner](https://github.com/HarrySpanner/) |    [/id/harryspanner](http://steamcommunity.com/id/harryspanner) |
 Goatrek      |  [/Goatrek](https://github.com/Goatrek/) |    [/id/Goatrek](http://steamcommunity.com/profiles/76561198000278021/) |
+Moothreene     |  [/Moothreene](https://github.com/moothreene/) |    [/id/Moothreene](http://steamcommunity.com/id/Moothreene) |
 
 ### Bug posting guidelines
 
