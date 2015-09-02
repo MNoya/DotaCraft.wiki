@@ -18,7 +18,7 @@ TheBrunox |  [/Thebrunox](https://github.com/thebrunox/) |    [/id/Thebrunox](ht
 gaius |  [/HarrySpanner](https://github.com/HarrySpanner/) |    [/id/harryspanner](http://steamcommunity.com/id/harryspanner) |
 Goatrek      |  [/Goatrek](https://github.com/Goatrek/) |    [/id/Goatrek](http://steamcommunity.com/profiles/76561198000278021/) |
 Moothreene     |  [/Moothreene](https://github.com/moothreene/) |    [/id/Moothreene](http://steamcommunity.com/id/Moothreene) |
-
+BlrPoodle |  [/BlrPoodle](https://github.com/BlrPoodle/) |    [/id/BlrPoodle]
 ### Bug posting guidelines
 
 When reporting bugs in the issue tracker, it will help prevent confusion if we follow a standard format. Each bug should have the following sections if possible.
