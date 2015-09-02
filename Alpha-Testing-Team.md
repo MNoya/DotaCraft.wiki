@@ -4,6 +4,8 @@ If you are interested in being part of the testing team, add your name in here.
 
 Make use of the [Test Commands](https://github.com/MNoya/DotaCraft/wiki/Test-Commands) to ease your debugging.
 
+Join the chat channel at [@GameSurge #dotacraft](https://kiwiirc.com/client/irc.gamesurge.net/?#dotacraft)
+
 | | GitHub | Steam |
 |--------|--------|--------|
 Noya      |  [/MNoya](https://github.com/MNoya/) |    [/id/mnoya](http://steamcommunity.com/id/mnoya) |
