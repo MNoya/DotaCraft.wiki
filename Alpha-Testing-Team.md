@@ -12,6 +12,7 @@ leedarhed |  [/leedarhed](https://github.com/PetarTilevRusev/) |    [/id/leedarh
 wFX      |  [/vhpanisa](https://github.com/vhpanisa/) |    [/id/wFX](http://steamcommunity.com/id/wFX_) |
 TheBrunox |  [/Thebrunox](https://github.com/thebrunox/) |    [/id/Thebrunox](http://steamcommunity.com/profiles/76561198126592317) |
 gaius |  [/HarrySpanner](https://github.com/HarrySpanner/) |    [/id/harryspanner](http://steamcommunity.com/id/harryspanner) |
+Goatrek      |  [/Goatrek](https://github.com/Goatrek/) |    [/id/Goatrek](http://steamcommunity.com/profiles/76561198000278021/) |
 
 ### Bug posting guidelines
 
