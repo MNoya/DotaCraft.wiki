@@ -2,6 +2,8 @@
 
 If you are interested in being part of the testing team, add your name - GitHub - Steam in here.
 
+Make use of the [Test Commands](https://github.com/MNoya/DotaCraft/wiki/Test-Commands) to ease your debugging.
+
 | | GitHub | Steam |
 |--------|--------|--------|
 Noya      |  [/MNoya](https://github.com/MNoya/) |    [/id/mnoya](http://steamcommunity.com/id/mnoya) |
