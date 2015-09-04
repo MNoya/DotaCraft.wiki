@@ -19,7 +19,7 @@ gaius |  [/HarrySpanner](https://github.com/HarrySpanner/) |    [/id/harryspanne
 Goatrek      |  [/Goatrek](https://github.com/Goatrek/) |    [/id/Goatrek](http://steamcommunity.com/profiles/76561198000278021/) |
 Moothreene     |  [/Moothreene](https://github.com/moothreene/) |    [/id/Moothreene](http://steamcommunity.com/id/Moothreene) |
 BlrPoodle |  [/BlrPoodle](https://github.com/BlrPoodle/) |    [/id/mynu4ek](https://steamcommunity.com/id/mynu4ek) |
-nooDy |  [/nooDy093](https://github.com/nooDy093/) |    [/id/nooDy0_](https://steamcommunity.com/id/nooDy0_) |
+nooDy |  [/nooDy093](https://github.com/nooDy093/) |    [/id/chudy0_](https://steamcommunity.com/id/chudy0_) |
 ### Bug posting guidelines
 
 When reporting bugs in the issue tracker, it will help prevent confusion if we follow a standard format. Each bug should have the following sections if possible.
