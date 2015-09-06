@@ -20,7 +20,9 @@ Goatrek      |  [/Goatrek](https://github.com/Goatrek/) |    [/id/Goatrek](http:
 Moothreene     |  [/Moothreene](https://github.com/moothreene/) |    [/id/Moothreene](http://steamcommunity.com/id/Moothreene) |
 BlrPoodle |  [/BlrPoodle](https://github.com/BlrPoodle/) |    [/id/mynu4ek](https://steamcommunity.com/id/mynu4ek) |
 nooDy |  [/nooDy093](https://github.com/nooDy093/) |    [/id/nooDy0](https://steamcommunity.com/id/nooDy0) |
+Aardvark | [/EpikAardvark](https://github.com/EpikAardvark) | [/id/EpikAardvark](http://steamcommunity.com/id/EpikAardvark/)
 ### Bug posting guidelines
+
 
 When reporting bugs in the issue tracker, it will help prevent confusion if we follow a standard format. Each bug should have the following sections if possible.
 
