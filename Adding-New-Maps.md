@@ -1,0 +1,12 @@
+**Required Files**
+* Map name format: `X-mapname.vmap`, X is the max number of players the map can hold.
+* Loading screen: 1920x1080 `mapname.png`
+* Minimap: 512x512 `mapname.png`
+
+Ladder Maps for reference: http://classic.battle.net/war3/maps/war3xmappictures.shtml
+
+**Current Map List**
+* 2-hillsofglory
+* 4-turtlerock
+* 6-coppercanyon
+
