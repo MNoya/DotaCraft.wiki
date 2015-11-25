@@ -7,12 +7,13 @@
   * `"mapname_map_description"   "Map description"`
 
 **Map Entities**
+
 In the [prefab folder](https://github.com/MNoya/DotaCraft/tree/master/content/dota_addons/dotacraft/maps/prefabs) there are various reutilizable prefabs that new maps should use. 
 
 * tavern.vmap
 * player_start.vmap
 * gold_mine.vmap
-* neutrals folder has many packs grouped by creature type, more can be added
+* neutrals/ folder has many packs grouped by creature type, more can be added as required
 * Neutral Shops (pending)
 
 Ladder Maps for reference: http://classic.battle.net/war3/maps/war3xmappictures.shtml
