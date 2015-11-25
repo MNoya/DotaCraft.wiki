@@ -2,6 +2,9 @@
 * Map name format: `X-mapname.vmap`, X is the max number of players the map can hold.
 * Loading screen: 1920x1080 `mapname.png`
 * Minimap: 512x512 `mapname.png`
+* Tooltips: 
+  * `"mapname_suggested_players"` "1v1 - 2v2"
+  * `"mapname_map_description"`   "Map description"
 
 Ladder Maps for reference: http://classic.battle.net/war3/maps/war3xmappictures.shtml
 
