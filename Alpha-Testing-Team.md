@@ -25,8 +25,8 @@ Coolkip | [/Coolkip](https://github.com/Coolkip) | [/id/Coolkip](http://steamcom
 Rezenik | [/Rezenik](https://github.com/Rezenik) | [/id/Rezenik](http://steamcommunity.com/id/Rezenik/)
 ravenguard98 | [/ravenguard98](https://github.com/ravenguard98) | [/id/ravenguard98](http://steamcommunity.com/id/ravenguard98/)
 cowsforyou | [/cowsforyou](https://github.com/cowsforyou) | [/id/cowsforyou](http://steamcommunity.com/id/cowsforyou/)
-luthfialdihe | [/luthfialdihe](https://github.com/luthfialdihe) | [/id/luthfialdihe](http://steamcommunity.com/id/luthfialdihe/)
-FrozenFlame | [/reese852](https://github.com/reese852) | [/id/reese852](http://steamcommunity.com/id/tylava/)
+luthfialdihe | [/luthfialdihe](https://github.com/luthfialdihe) | ???
+FrozenFlame | [/reese852](https://github.com/reese852) | ???
 ### Bug posting guidelines
 
 
