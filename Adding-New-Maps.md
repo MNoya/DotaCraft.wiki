@@ -1,5 +1,5 @@
 **Required Files**
-* Map name format: `X-mapname.vmap`, X is the max number of players the map can hold.
+* Map name format: `X_mapname.vmap`, X is the max number of players the map can hold.
 * Loading screen: 1920x1080 `mapname.png`
 * Minimap: 512x512 `mapname.png`
 * Tooltips: 
