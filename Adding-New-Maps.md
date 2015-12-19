@@ -19,7 +19,9 @@ In the [prefab folder](https://github.com/MNoya/DotaCraft/tree/master/content/do
 Ladder Maps for reference: http://classic.battle.net/war3/maps/war3xmappictures.shtml
 
 **Current Map List**
-* 2-hillsofglory
-* 4-turtlerock
-* 6-coppercanyon
+* 2_hillsofglory
+* 2_meltingvalley
+* 4_turtlerock
+* 4_phantomgrove
+* 6_coppercanyon
 
