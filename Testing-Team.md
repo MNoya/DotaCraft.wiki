@@ -1,4 +1,4 @@
-If you are interested in being part of the testing team, add your name in here. A developer will contact you
+If you are interested in being part of the testing team, add your name in here.
 
 Make use of the [Test Commands](https://github.com/MNoya/DotaCraft/wiki/Test-Commands) to ease your debugging.
 
@@ -7,6 +7,7 @@ Join the chat channel at [#dotacraft @GameSurge](https://kiwiirc.com/client/irc.
 ## Testers
 | | GitHub | Steam |
 |--------|--------|--------|
+SQL | [/justSQL](https://github.com/justSQL) | [/id/SQL](http://steamcommunity.com/profiles/76561198044626769/) |
 Arhowk    |  [/Arhowk](https://github.com/Arhowk/) | [/id/arhowk](http://steamcommunity.com/profiles/76561198028163607) |
 Dun1007 |  [/Dun1007](https://github.com/dun1007) | [/id/Dun1007](http://steamcommunity.com/profiles/76561198043890305) |
 SsnL      |  [/SsnL](https://github.com/SsnL/) |    [/id/SsnL](http://steamcommunity.com/id/SsnL) |
