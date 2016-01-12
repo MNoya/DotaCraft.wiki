@@ -1,17 +1,13 @@
-### Members
-
-If you are interested in being part of the testing team, add your name in here.
+If you are interested in being part of the testing team, add your name in here. A developer will contact you
 
 Make use of the [Test Commands](https://github.com/MNoya/DotaCraft/wiki/Test-Commands) to ease your debugging.
 
 Join the chat channel at [#dotacraft @GameSurge](https://kiwiirc.com/client/irc.gamesurge.net/?#dotacraft)
 
+## Testers
 | | GitHub | Steam |
 |--------|--------|--------|
-Noya      |  [/MNoya](https://github.com/MNoya/) |    [/id/mnoya](http://steamcommunity.com/id/mnoya) |
-wFX      |  [/vhpanisa](https://github.com/vhpanisa/) |    [/id/wFX](http://steamcommunity.com/id/wFX_) |
 Arhowk    |  [/Arhowk](https://github.com/Arhowk/) | [/id/arhowk](http://steamcommunity.com/profiles/76561198028163607) |
-Infekma | [/Infekma](https://github.com/Infekma/) | [/id/Infekma](http://steamcommunity.com/id/Infekma) |
 Dun1007 |  [/Dun1007](https://github.com/dun1007) | [/id/Dun1007](http://steamcommunity.com/profiles/76561198043890305) |
 SsnL      |  [/SsnL](https://github.com/SsnL/) |    [/id/SsnL](http://steamcommunity.com/id/SsnL) |
 leedarhed |  [/leedarhed](https://github.com/PetarTilevRusev/) |    [/id/leedarhed](http://steamcommunity.com/id/leedarhed) |
@@ -23,7 +19,6 @@ ravenguard98 | [/ravenguard98](https://github.com/ravenguard98) | [/id/ravenguar
 cowsforyou | [/cowsforyou](https://github.com/cowsforyou) | [/id/cowsforyou](http://steamcommunity.com/id/cowsforyou/)
 
 ### Bug posting guidelines
-
 
 When reporting bugs in the issue tracker, it will help prevent confusion if we follow a standard format. Each bug should have the following sections if possible.
 
