@@ -19,6 +19,7 @@ Coolkip | [/Coolkip](https://github.com/Coolkip) | [/id/Coolkip](http://steamcom
 ravenguard98 | [/ravenguard98](https://github.com/ravenguard98) | [/id/ravenguard98](http://steamcommunity.com/id/ravenguard98/)
 cowsforyou | [/cowsforyou](https://github.com/cowsforyou) | [/id/cowsforyou](http://steamcommunity.com/id/cowsforyou/)
 Juxtapo | [/Juxtapo](https://github.com/Juxtapo) | [/id/Juxtapo](http://steamcommunity.com/id/Juxtapo/)
+DBX_5 | [/DBX5](https://github.com/Juxtapo) | [/id/DBX5](http://steamcommunity.com/profiles/76561197991983406/)
 
 ### Bug posting guidelines
 
