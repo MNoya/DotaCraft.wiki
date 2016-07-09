@@ -10,6 +10,7 @@
 
 In the [prefab folder](https://github.com/MNoya/DotaCraft/tree/master/content/dota_addons/dotacraft/maps/prefabs) there are various reutilizable prefabs that new maps should use. 
 
+* dotacraft_entities.vmap (required)
 * tavern.vmap
 * player_start.vmap
 * gold_mine.vmap
