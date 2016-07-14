@@ -21,6 +21,7 @@ cowsforyou | [/cowsforyou](https://github.com/cowsforyou) | [/id/cowsforyou](htt
 Juxtapo | [/Juxtapo](https://github.com/Juxtapo) | [/id/Juxtapo](http://steamcommunity.com/id/Juxtapo/)
 DBX_5 | [/DBX5](https://github.com/Juxtapo) | [/id/DBX5](http://steamcommunity.com/profiles/76561197991983406/)
 Califax | [/Califax526](https://github.com/Califax526) | [/id/Califax](http://steamcommunity.com/profiles/76561198082827005/)
+Madman | [/madman20015](https://github.com/madman20015) | [/id/madman20015](http://steamcommunity.com/profiles/76561198069955847/)
 
 ### Bug posting guidelines
 
