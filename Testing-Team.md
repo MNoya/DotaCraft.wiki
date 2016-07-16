@@ -22,6 +22,7 @@ Juxtapo | [/Juxtapo](https://github.com/Juxtapo) | [/id/Juxtapo](http://steamcom
 DBX_5 | [/DBX5](https://github.com/Juxtapo) | [/id/DBX5](http://steamcommunity.com/profiles/76561197991983406/)
 Califax | [/Califax526](https://github.com/Califax526) | [/id/Califax](http://steamcommunity.com/profiles/76561198082827005/)
 Madman | [/madman20015](https://github.com/madman20015) | [/id/madman20015](http://steamcommunity.com/profiles/76561198069955847/)
+BBmolla | [/BBmolla](https://github.com/BBmolla) | [/id/BBmolla](http://steamcommunity.com/profiles/76561198023644937)
 
 ### Bug posting guidelines
 
