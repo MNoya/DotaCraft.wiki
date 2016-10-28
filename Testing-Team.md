@@ -18,11 +18,9 @@ Aardvark | [/EpikAardvark](https://github.com/EpikAardvark) | [/id/EpikAardvark]
 Coolkip | [/Coolkip](https://github.com/Coolkip) | [/id/Coolkip](http://steamcommunity.com/id/coolkip/)
 ravenguard98 | [/ravenguard98](https://github.com/ravenguard98) | [/id/ravenguard98](http://steamcommunity.com/id/ravenguard98/)
 cowsforyou | [/cowsforyou](https://github.com/cowsforyou) | [/id/cowsforyou](http://steamcommunity.com/id/cowsforyou/)
-Juxtapo | [/Juxtapo](https://github.com/Juxtapo) | [/id/Juxtapo](http://steamcommunity.com/id/Juxtapo/)
 DBX_5 | [/DBX5](https://github.com/Juxtapo) | [/id/DBX5](http://steamcommunity.com/profiles/76561197991983406/)
 Califax | [/Califax526](https://github.com/Califax526) | [/id/Califax](http://steamcommunity.com/profiles/76561198082827005/)
 Madman | [/madman20015](https://github.com/madman20015) | [/id/madman20015](http://steamcommunity.com/profiles/76561198069955847/)
-BBmolla | [/BBmolla](https://github.com/BBmolla) | [/id/BBmolla](http://steamcommunity.com/profiles/76561198023644937)
 D3nyMe | [/d3nyme](https://github.com/d3nyme) | [/id/d3nymai](http://steamcommunity.com/id/d3nymai)
 
 ### Bug posting guidelines
