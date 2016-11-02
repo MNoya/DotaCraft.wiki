@@ -22,6 +22,7 @@ DBX_5 | [/DBX5](https://github.com/Juxtapo) | [/id/DBX5](http://steamcommunity.c
 Califax | [/Califax526](https://github.com/Califax526) | [/id/Califax](http://steamcommunity.com/profiles/76561198082827005/)
 Madman | [/madman20015](https://github.com/madman20015) | [/id/madman20015](http://steamcommunity.com/profiles/76561198069955847/)
 D3nyMe | [/d3nyme](https://github.com/d3nyme) | [/id/d3nymai](http://steamcommunity.com/id/d3nymai)
+EmikiIchimaru|[/EmikiIchimaru](https://github.com/EmikiIchimaru)
 
 ### Bug posting guidelines
 
