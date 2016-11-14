@@ -24,7 +24,7 @@ Madman | [/madman20015](https://github.com/madman20015) | [/id/madman20015](http
 D3nyMe | [/d3nyme](https://github.com/d3nyme) | [/id/d3nymai](http://steamcommunity.com/id/d3nymai)
 EmikiIchimaru|[/EmikiIchimaru](https://github.com/EmikiIchimaru) | [/id/emiki](http://steamcommunity.com/profiles/76561198181553503)
 Terran | [/terran24](https://github.com/terran24) | [/id/terran24](http://steamcommunity.com/id/IWantBitCoin)
-
+pula | [/pula](https://github.com/cgudea) | [/id/pula](http://steamcommunity.com/profiles/76561198025321033)
 
 ### Bug posting guidelines
 
